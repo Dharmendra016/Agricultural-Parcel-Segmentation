@@ -1,0 +1,43 @@
+2026-01-12 16:26:01,141 - 🚀 Starting Training for Subset Size: 100
+2026-01-12 16:26:16,166 - Epoch 1: Tr_Loss=1.3812, Val_Loss=0.8832, mIoU=0.0902
+2026-01-12 16:26:16,311 -   -> Saved Best Model
+2026-01-12 16:26:22,112 - Epoch 2: Tr_Loss=1.1484, Val_Loss=0.7285, mIoU=0.0752
+2026-01-12 16:26:28,367 - Epoch 3: Tr_Loss=0.9048, Val_Loss=0.6850, mIoU=0.1120
+2026-01-12 16:26:28,561 -   -> Saved Best Model
+2026-01-12 16:26:34,401 - Epoch 4: Tr_Loss=0.6609, Val_Loss=0.6216, mIoU=0.1350
+2026-01-12 16:26:34,608 -   -> Saved Best Model
+2026-01-12 16:26:40,940 - Epoch 5: Tr_Loss=0.4763, Val_Loss=0.3945, mIoU=0.3521
+2026-01-12 16:26:41,132 -   -> Saved Best Model
+2026-01-12 16:26:47,356 - Epoch 6: Tr_Loss=0.3967, Val_Loss=0.3219, mIoU=0.4101
+2026-01-12 16:26:47,544 -   -> Saved Best Model
+2026-01-12 16:26:53,930 - Epoch 7: Tr_Loss=0.3571, Val_Loss=0.3335, mIoU=0.3472
+2026-01-12 16:27:00,293 - Epoch 8: Tr_Loss=0.3488, Val_Loss=0.3922, mIoU=0.1909
+2026-01-12 16:27:07,550 - Epoch 9: Tr_Loss=0.2918, Val_Loss=0.2769, mIoU=0.3041
+2026-01-12 16:27:13,520 - Epoch 10: Tr_Loss=0.2955, Val_Loss=0.2417, mIoU=0.4395
+2026-01-12 16:27:13,715 -   -> Saved Best Model
+2026-01-12 16:27:20,671 - Epoch 11: Tr_Loss=0.2784, Val_Loss=0.2898, mIoU=0.4937
+2026-01-12 16:27:20,871 -   -> Saved Best Model
+2026-01-12 16:27:26,786 - Epoch 12: Tr_Loss=0.2215, Val_Loss=0.2649, mIoU=0.4863
+2026-01-12 16:27:33,220 - Epoch 13: Tr_Loss=0.2131, Val_Loss=0.2365, mIoU=0.4822
+2026-01-12 16:27:39,184 - Epoch 14: Tr_Loss=0.2423, Val_Loss=0.2362, mIoU=0.6284
+2026-01-12 16:27:39,389 -   -> Saved Best Model
+2026-01-12 16:27:46,008 - Epoch 15: Tr_Loss=0.2176, Val_Loss=0.2416, mIoU=0.5371
+2026-01-12 16:27:52,345 - Epoch 16: Tr_Loss=0.1936, Val_Loss=0.1960, mIoU=0.5365
+2026-01-12 16:27:58,869 - Epoch 17: Tr_Loss=0.1989, Val_Loss=0.2282, mIoU=0.5328
+2026-01-12 16:28:04,880 - Epoch 18: Tr_Loss=0.1734, Val_Loss=0.2325, mIoU=0.5404
+2026-01-12 16:28:11,515 - Epoch 19: Tr_Loss=0.1409, Val_Loss=0.2155, mIoU=0.6438
+2026-01-12 16:28:11,717 -   -> Saved Best Model
+2026-01-12 16:28:17,723 - Epoch 20: Tr_Loss=0.1372, Val_Loss=0.2260, mIoU=0.5402
+2026-01-12 16:28:24,729 - Epoch 21: Tr_Loss=0.1227, Val_Loss=0.2250, mIoU=0.5379
+2026-01-12 16:28:30,815 - Epoch 22: Tr_Loss=0.1289, Val_Loss=0.2743, mIoU=0.5360
+2026-01-12 16:28:37,404 - Epoch 23: Tr_Loss=0.1389, Val_Loss=0.2297, mIoU=0.6211
+2026-01-12 16:28:43,421 - Epoch 24: Tr_Loss=0.1187, Val_Loss=0.2481, mIoU=0.6416
+2026-01-12 16:28:50,149 - Epoch 25: Tr_Loss=0.1100, Val_Loss=0.2451, mIoU=0.6400
+2026-01-12 16:28:56,490 - Epoch 26: Tr_Loss=0.1205, Val_Loss=0.2389, mIoU=0.6372
+2026-01-12 16:29:03,115 - Epoch 27: Tr_Loss=0.1199, Val_Loss=0.2598, mIoU=0.6460
+2026-01-12 16:29:03,330 -   -> Saved Best Model
+2026-01-12 16:29:09,412 - Epoch 28: Tr_Loss=0.1084, Val_Loss=0.2703, mIoU=0.6463
+2026-01-12 16:29:09,627 -   -> Saved Best Model
+2026-01-12 16:29:16,310 - Epoch 29: Tr_Loss=0.1025, Val_Loss=0.2569, mIoU=0.6462
+2026-01-12 16:29:22,366 - Epoch 30: Tr_Loss=0.1126, Val_Loss=0.2785, mIoU=0.6462
+2026-01-12 16:29:23,027 - Evaluating on Fixed Test Set...
